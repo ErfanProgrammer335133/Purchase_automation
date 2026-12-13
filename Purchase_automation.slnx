@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Purcahse_automation_api/Purcahse_automation_api.csproj" />
+  <Project Path="Purcahse_automation_application/Purcahse_automation_application.csproj" />
+  <Project Path="Purcahse_automation_infrastructure/Purcahse_automation_infrastructure.csproj" />
+  <Project Path="Purchase_aautomation_domain/Purchase_aautomation_domain.csproj" />
+</Solution>
